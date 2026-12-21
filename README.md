@@ -5,6 +5,8 @@
 This repository contains **only the built releases** of FL Launcher.
 There's no source code here.
 
+Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.
+
 ## Screenshots
 
 | Home ("Continue") | A build |
@@ -86,6 +88,7 @@ Things most launchers do not have all in one place:
 | Repository | What's there |
 |---|---|
 | [fl-bridge](https://github.com/Faneraiy14/fl-bridge) | releases of `FLBridge.jar` — the mod loader the launcher downloads on its own |
+| [fl-mods](https://github.com/Faneraiy14/fl-mods) | releases of mods for FL Loader — the launcher lists and installs them on its own |
 | source code | in a private repository |
 
 ## Files in a release
