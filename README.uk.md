@@ -4,6 +4,8 @@
 
 Цей репозиторій містить **тільки готові збірки** FL Launcher. Вихідного коду тут немає.
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 ## Скріншоти
 
 | Головна («Продовжити») | Збірка |
@@ -74,6 +76,7 @@ Fabric, Forge, NeoForge та Quilt, пошук і встановлення мо�
 | Репозиторій | Що там |
 |---|---|
 | [fl-bridge](https://github.com/Faneraiy14/fl-bridge) | релізи `FLBridge.jar` — мод-лоадер, який лаунчер завантажує сам |
+| [fl-mods](https://github.com/Faneraiy14/fl-mods) | релізи модів для FL Loader — лаунчер сам показує їх і встановлює |
 | вихідний код | у приватному репозиторії |
 
 ## Файли в релізі
